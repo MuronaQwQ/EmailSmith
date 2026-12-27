@@ -39,7 +39,7 @@ Related issue: <!-- "Closes #123", or "None" for a small fix. Large features, ne
 - [ ] `npm run lint`
 - [ ] `npm run build`
 - [ ] I added or updated tests for changed behavior.
-- [ ] I included screenshots or recordings for meaningful UI changes, or marked this not applicable below.
+- [ ] I included before and after screenshots for UI changes, or marked this not applicable below because there are none.
 
 ## Risk and deployment
 
