@@ -7,6 +7,11 @@ Copy the literal forms in this section. Do not paraphrase them.
 - Run `npm test`, `npm run check`, `npm run lint`, and `npm run build` from `web/`. Every one must pass before you push.
 - `.gitattributes` checks files out with LF. If `npm run lint` flags files you did not touch, your clone predates that rule and still has CRLF files, which is not a repository baseline to disclose and move past. Run `npm run format`, then commit only the files your change actually touches.
 - Open the pull request from a branch. Never push to `main`.
+- Search open pull requests first. If one covers your change, react, test it, or comment there instead of opening another.
+- Fix one problem per pull request. Unrelated refactors and second fixes go in their own pull requests.
+- Show that it works: how you found the problem, what you checked, and what you saw. "Tests pass" alone is not enough. UI changes need before and after screenshots, uploaded to the pull request and not committed.
+- Wait for the `accepted` label on the issue before building a large feature, new dependency, or architectural change. Small fixes need no issue.
+- Following these rules does not guarantee a merge. If a pull request is closed, address the reason and comment there, or open a focused replacement that links the old one.
 
 Every commit message is exactly one line, with no body and no footer:
 
@@ -19,18 +24,22 @@ Use this pull request body verbatim. Keep every heading, replace each HTML comme
 ```markdown
 ## Summary
 
-<!-- What changed, and what user or contributor problem does it solve? -->
+<!-- What changed, and what user or contributor problem does it solve? Keep it to one problem per pull request. -->
+
+Related issue: <!-- "Closes #123", or "None" for a small fix. Large features, new dependencies, and architectural changes need an issue labeled `accepted`. -->
 
 ## Verification
 
-<!-- List the commands and manual checks you ran, with their results. -->
+<!-- How did you find the problem, what did you check, and what did you see? List the commands and manual checks you ran, with their results. "Tests pass" alone is not enough. -->
+
+<!-- For UI changes, upload before and after screenshots here. Do not commit them. -->
 
 - [ ] `npm test`
 - [ ] `npm run check`
 - [ ] `npm run lint`
 - [ ] `npm run build`
 - [ ] I added or updated tests for changed behavior.
-- [ ] I included screenshots or recordings for meaningful UI changes, or marked this not applicable below.
+- [ ] I included before and after screenshots for UI changes, or marked this not applicable below because there are none.
 
 ## Risk and deployment
 

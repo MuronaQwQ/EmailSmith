@@ -1,17 +1,21 @@
 ## Summary
 
-<!-- What changed, and what user or contributor problem does it solve? -->
+<!-- What changed, and what user or contributor problem does it solve? Keep it to one problem per pull request. -->
+
+Related issue: <!-- "Closes #123", or "None" for a small fix. Large features, new dependencies, and architectural changes need an issue labeled `accepted`. -->
 
 ## Verification
 
-<!-- List the commands and manual checks you ran, with their results. -->
+<!-- How did you find the problem, what did you check, and what did you see? List the commands and manual checks you ran, with their results. "Tests pass" alone is not enough. -->
+
+<!-- For UI changes, upload before and after screenshots here. Do not commit them. -->
 
 - [ ] `npm test`
 - [ ] `npm run check`
 - [ ] `npm run lint`
 - [ ] `npm run build`
 - [ ] I added or updated tests for changed behavior.
-- [ ] I included screenshots or recordings for meaningful UI changes, or marked this not applicable below.
+- [ ] I included before and after screenshots for UI changes, or marked this not applicable below because there are none.
 
 ## Risk and deployment
 
