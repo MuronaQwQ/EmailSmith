@@ -6,8 +6,8 @@ By participating, you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Before you start
 
-- Search existing issues and pull requests before opening a duplicate.
-- Open an issue before a large feature, dependency change, or architectural change.
+- Search existing issues and open pull requests first. If a pull request already covers your change, react, test it, or comment there instead of opening another.
+- Open an issue before a large feature, new dependency, or architectural change, and wait for the `accepted` label before building it. Small fixes need no issue.
 - Never include real contact details, private profile images, credentials, or browser-storage exports in an issue, fixture, screenshot, or commit.
 - Use synthetic signature data in tests and examples.
 
@@ -82,11 +82,13 @@ node .github/scripts/check-commit-messages.mjs main HEAD
 
 ## Pull requests
 
-- Keep the change focused and explain the user-visible outcome.
-- List the validation commands you ran and their results.
-- Include screenshots or recordings for meaningful UI changes.
+- Fix one problem per pull request and explain the user-visible outcome. Unrelated refactors and second fixes go in their own pull requests.
+- Show that it works: how you found the problem, what you checked, and what you saw. List the validation commands you ran and their results, but "tests pass" alone is not enough.
+- Include before and after screenshots for UI changes. Upload them to the pull request instead of committing them.
 - Call out privacy, email-client compatibility, dependency-size, or Vercel deployment implications.
 - Respond to review comments with either a fix or a concise technical explanation.
+
+Following these rules does not guarantee a merge. If your pull request is closed, address the reason and comment there, or open a focused replacement that links the old one.
 
 ## AI attribution
 
